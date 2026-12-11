@@ -11,12 +11,6 @@ export default function Header() {
   const [headerHeight, setHeaderHeight] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const updateHeaderHeight = () => {
-    if (headerRef.current) {
-      setHeaderHeight(headerRef.current.offsetHeight);
-    }
-  };
-
   const toggleMenu = () => {
     setMenuOpen((prev) => !prev);
   };
@@ -30,9 +24,23 @@ export default function Header() {
   };
 
   useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+
+    const root = document.documentElement;
+    const updateHeaderHeight = () => {
+      const height = header.offsetHeight;
+      setHeaderHeight(height);
+      root.style.setProperty("--portfolio-header-height", `${height}px`);
+    };
+
     updateHeaderHeight();
-    window.addEventListener("resize", updateHeaderHeight);
-    return () => window.removeEventListener("resize", updateHeaderHeight);
+    const observer = new ResizeObserver(updateHeaderHeight);
+    observer.observe(header);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--portfolio-header-height");
+    };
   }, []);
 
   return (
@@ -80,8 +88,12 @@ export default function Header() {
             </ul>
 
             {/* Botão Hamburguer */}
-            <div
+            <button
               id="burguer-cont"
+              type="button"
+              aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+              aria-expanded={menuOpen}
+              aria-controls="portfolio-mobile-menu"
               className="md:hidden w-[3rem] py-[2.2rem] cursor-pointer"
               onClick={toggleMenu}
             >
@@ -90,13 +102,14 @@ export default function Header() {
               ) : (
                 <IoCloseSharp size={"full"} color="#eee" />
               )}
-            </div>
+            </button>
           </div>
         </div>
 
         {/* Menu mobile */}
         <div
-          className={`absolute top-full w-full bg-[#0D1117] transition-all duration-300 shadow-[0_5px_5px_0_rgba(255,255,255,0.1)] ${
+          id="portfolio-mobile-menu"
+          className={`md:hidden absolute top-full w-full bg-[#0D1117] transition-all duration-300 shadow-[0_5px_5px_0_rgba(255,255,255,0.1)] ${
             menuOpen ? "opacity-100 visible" : "opacity-0 invisible"
           }`}
         >
@@ -106,10 +119,10 @@ export default function Header() {
                 <li
                   key={idx}
                   className="border-b border-neutral-800 first:border-t"
-                  onClick={closeMenu}
                 >
                   <a
                     href={`#${text.toLowerCase()}`}
+                    onClick={closeMenu}
                     className="block px-[3rem] py-[2.5rem] text-[1.6rem] font-bold uppercase tracking-[2px] text-[#eee] text-right hover:text-[#8234e9] transition-colors duration-300"
                   >
                     {text}

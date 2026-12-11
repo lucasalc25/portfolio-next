@@ -17,11 +17,12 @@ export default function Contact() {
 
   return (
     <section
-      id="contato"
       className="section bg-cover bg-center second-pad dynamic-bg"
     >
       <div className="section-container">
-        <h2 className="section-title">Contato</h2>
+        <h2 id="contato" className="section-title">
+          Contato
+        </h2>
         <p className="description" style={{ textAlign: "center" }}>
           Tem uma dúvida, proposta ou sugestão? Preencha o formulário abaixo e
           responderei o mais breve possível.

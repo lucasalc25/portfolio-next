@@ -37,16 +37,44 @@ body {
   @keyframes mouse-scroll {
     0% {
       opacity: 1;
-      top: 15px;
+      top: var(--scroll-indicator-start, 15px);
     }
     100% {
       opacity: 0;
-      top: 70px;
+      top: var(--scroll-indicator-end, 70px);
     }
   }
 
   .before\:animate-mouse-scroll::before {
     animation: mouse-scroll 1.3s infinite;
+  }
+}
+
+.mobile-scroll-arrow {
+  --scroll-indicator-start: 0px;
+  --scroll-indicator-end: 12px;
+  top: var(--scroll-indicator-start);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mobile-scroll-arrow {
+    animation: mouse-scroll 1.3s infinite;
+  }
+}
+
+.section-title[id] {
+  scroll-margin-top: 12rem;
+}
+
+@media (max-width: 900px) {
+  .section-title[id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@media (width < 48rem) {
+  .section-title[id] {
+    scroll-margin-top: calc(var(--portfolio-header-height, 9.4rem) + 1.5rem);
   }
 }
 
@@ -320,10 +348,6 @@ body {
 
   #welcome-title {
     font-size: 4rem;
-  }
-
-  #mouse {
-    border: none;
   }
 
   .section-title::after {

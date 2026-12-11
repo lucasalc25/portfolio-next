@@ -79,9 +79,11 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projetos" className="sections second-pad">
+    <section className="sections second-pad">
       <div className="section-container">
-        <h2 className="section-title">Projetos</h2>
+        <h2 id="projetos" className="section-title">
+          Projetos
+        </h2>
         <p className="description" style={{ textAlign: "center" }}>
           Aqui você encontrará meus principais projetos. Espero que goste!
         </p>

@@ -36,12 +36,26 @@ export default function Welcome() {
 
       <div
         id="mouse-scroll-cont"
+        aria-hidden="true"
         className="absolute bottom-[5%] left-1/2 -translate-x-1/2"
       >
         <div
           id="mouse"
-          className="relative w-[80px] h-[110px] border-2 border-neutral-300 rounded-[60px] overflow-hidden before:content-[''] before:absolute before:w-[9px] before:h-[18px] before:top-[15px] before:left-1/2 before:-translate-x-1/2 before:bg-neutral-300 before:rounded-full before:opacity-100 before:animate-mouse-scroll"
-        ></div>
+          className="relative hidden md:block w-[80px] h-[110px] border-2 border-neutral-300 rounded-[60px] overflow-hidden before:content-[''] before:absolute before:w-[9px] before:h-[18px] before:top-[15px] before:left-1/2 before:-translate-x-1/2 before:bg-neutral-300 before:rounded-full before:opacity-100 before:animate-mouse-scroll"
+        />
+        <div className="relative h-12 w-8 md:hidden">
+          <svg
+            className="mobile-scroll-arrow absolute inset-x-0 h-8 w-8 text-neutral-300"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M12 4v15m-6-6 6 6 6-6" />
+          </svg>
+        </div>
       </div>
     </section>
   );
