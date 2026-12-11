@@ -57,6 +57,10 @@ body {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  html:has(#home) {
+    scroll-behavior: smooth;
+  }
+
   .mobile-scroll-arrow {
     animation: mouse-scroll 1.3s infinite;
   }

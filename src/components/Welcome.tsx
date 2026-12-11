@@ -43,9 +43,9 @@ export default function Welcome() {
           id="mouse"
           className="relative hidden md:block w-[80px] h-[110px] border-2 border-neutral-300 rounded-[60px] overflow-hidden before:content-[''] before:absolute before:w-[9px] before:h-[18px] before:top-[15px] before:left-1/2 before:-translate-x-1/2 before:bg-neutral-300 before:rounded-full before:opacity-100 before:animate-mouse-scroll"
         />
-        <div className="relative h-12 w-8 md:hidden">
+        <div className="relative h-20 w-16 md:hidden">
           <svg
-            className="mobile-scroll-arrow absolute inset-x-0 h-8 w-8 text-neutral-300"
+            className="mobile-scroll-arrow absolute inset-x-0 h-16 w-16 text-neutral-300"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
