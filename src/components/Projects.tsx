@@ -60,12 +60,12 @@ const projects = [
     src: "/tmdb-explorer",
   },
   {
-    img: "/images/quiz-battle.png",
-    alt: "Quiz Battle",
-    title: "Quiz Battle",
+    img: "/images/deskops.webp",
+    alt: "DeskOps: painel de chamados de TI com indicadores e detalhes do atendimento",
+    title: "DeskOps | Central de suporte",
     type: "next",
-    desc: "Quiz interativo desenvolvido em Python/Flask com banco de dados SQL. O projeto conta com ranking semanal e de melhor partida, roleta animada de temas com áudio, timer por pergunta e feedback em tempo real",
-    src: "https://quiz-battle.up.railway.app/",
+    desc: "Demonstração de triagem de chamados de TI com filtros, prioridades, prazos de atendimento e histórico. Feita com Next.js, React e TypeScript, consulta dados fictícios em uma API com SQLite e salva alterações da demo no navegador.",
+    src: "/support-desk",
   },
   {
     img: "/images/easylog.png",
@@ -79,9 +79,11 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projetos" className="sections second-pad">
+    <section className="sections second-pad">
       <div className="section-container">
-        <h2 className="section-title">Projetos</h2>
+        <h2 id="projetos" className="section-title">
+          Projetos
+        </h2>
         <p className="description" style={{ textAlign: "center" }}>
           Aqui você encontrará meus principais projetos. Espero que goste!
         </p>
