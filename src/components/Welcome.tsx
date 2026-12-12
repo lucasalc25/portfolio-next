@@ -37,7 +37,7 @@ export default function Welcome() {
       <div
         id="mouse-scroll-cont"
         aria-hidden="true"
-        className="absolute bottom-[calc(5%+30px)] left-1/2 -translate-x-1/2 md:bottom-[5%]"
+        className="absolute bottom-[calc(5%+80px)] left-1/2 -translate-x-1/2 md:bottom-[5%]"
       >
         <div
           id="mouse"
