@@ -52,7 +52,7 @@ body {
 
 .mobile-scroll-arrow {
   --scroll-indicator-start: 0px;
-  --scroll-indicator-end: 12px;
+  --scroll-indicator-end: 27px;
   top: var(--scroll-indicator-start);
 }
 
