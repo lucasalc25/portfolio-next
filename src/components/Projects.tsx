@@ -7,7 +7,7 @@ const projects = [
     img: "/images/zetta.webp",
     alt: "Página inicial da Zetta Soluções Digitais com os projetos da empresa",
     title: "Zetta Soluções Digitais",
-    desc: "Site da agência que cofundei, com captação por formulário e WhatsApp. O painel privado da equipe reúne CRM em Kanban com indicadores, prospecção no Google Maps e Instagram via Apify e busca de perfis e sites com SerpApi.",
+    desc: "Site da agência que cofundei, com captação por formulário e WhatsApp. O painel privado da equipe, instalável no celular como aplicativo web (PWA), reúne CRM em Kanban com indicadores, prospecção no Google Maps e Instagram via Apify e busca de perfis e sites com SerpApi.",
     planned: "buscas agendadas e follow-up automático.",
     src: "https://zettasolucoes.online/",
     label: "Visitar site",
