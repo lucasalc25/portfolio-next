@@ -45,17 +45,17 @@ export default function Footer() {
           </a>
         </li>
         <li className="menu__item">
-          <a href="#about" className="menu__link">
+          <a href="#sobre" className="menu__link">
             Sobre
           </a>
         </li>
         <li className="menu__item">
-          <a href="#projects" className="menu__link">
+          <a href="#projetos" className="menu__link">
             Projetos
           </a>
         </li>
         <li className="menu__item">
-          <a href="#contact" className="menu__link">
+          <a href="#contato" className="menu__link">
             Contato
           </a>
         </li>

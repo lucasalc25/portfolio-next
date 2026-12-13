@@ -8,7 +8,7 @@ import Welcome from "../components/Welcome";
 
 export default function RootLayout() {
   return (
-    <div>
+    <div id="home">
       <Header />
 
       <Welcome />

@@ -16,15 +16,14 @@ import { SiStyledcomponents } from "react-icons/si";
 
 export default function About() {
   return (
-    <section id="sobre" className="sections about second-pad">
+    <section className="sections about second-pad">
       <div className="section-container about-container">
-        <h2 className="section-title">Sobre</h2>
+        <h2 id="sobre" className="section-title">
+          Sobre
+        </h2>
         <p className="description">
-          Estudante de Ciência da Computação na UNIP, venho me especializando em
-          Desenvolvimento Front-end há 3 anos, criando projetos acadêmicos e
-          pessoais com as tecnologias abaixo. Atualmente, desenvolvo um Design
-          System como TCC, unindo boas práticas de usabilidade e consistência
-          visual.
+          Sou formado em Ciência da Computação pela UNIP, atuo com suporte
+          técnico e desenvolvo aplicações web com React, Next.js e TypeScript.
         </p>
         <a className="btn btn-average" href="#contato">
           Contato
