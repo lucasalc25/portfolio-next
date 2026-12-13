@@ -7,9 +7,9 @@ const projects = [
     img: "/images/zetta.webp",
     alt: "Página inicial da Zetta Soluções Digitais com os projetos da empresa",
     title: "Zetta Soluções Digitais",
-    desc: "Site da agência que cofundei, com vitrine de projetos e captação de pedidos por formulário e WhatsApp. No painel interno, os sócios acompanham leads em Kanban, com responsáveis, histórico e indicadores. A prospecção usa Apify para consultar Google Maps e Instagram, filtrar empresas e evitar duplicidades.",
-    validation: "Busca de perfis e sites oficiais com SerpApi, com consultas em paralelo, progresso e controle de consumo.",
-    planned: "Buscas agendadas e automação de follow-up comercial.",
+    desc: "Site da agência que cofundei, com captação por formulário e WhatsApp, CRM em Kanban com indicadores e prospecção no Google Maps e Instagram via Apify.",
+    validation: "busca de perfis e sites com SerpApi.",
+    planned: "buscas agendadas e follow-up automático.",
     src: "https://zettasolucoes.online/",
     label: "Visitar site",
   },
@@ -75,14 +75,11 @@ export default function Projects() {
                 </h3>
                 <div className="text-[1.8rem] text-[#eee] max-w-[60rem] leading-[1.7] mb-12">
                   <p className={label ? "text-left" : "text-justify"}>{desc}</p>
-                  {validation && (
+                  {(validation || planned) && (
                     <p className="mt-4 text-left">
-                      <strong>Em validação:</strong> {validation}
-                    </p>
-                  )}
-                  {planned && (
-                    <p className="mt-4 text-left">
-                      <strong>Planejado:</strong> {planned}
+                      {validation && <><strong>Em validação:</strong> {validation}</>}
+                      {validation && planned && " "}
+                      {planned && <><strong>Planejado:</strong> {planned}</>}
                     </p>
                   )}
                 </div>
