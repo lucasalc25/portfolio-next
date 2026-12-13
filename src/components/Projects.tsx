@@ -7,8 +7,7 @@ const projects = [
     img: "/images/zetta.webp",
     alt: "Página inicial da Zetta Soluções Digitais com os projetos da empresa",
     title: "Zetta Soluções Digitais",
-    desc: "Site da agência que cofundei, com captação por formulário e WhatsApp, CRM em Kanban com indicadores e prospecção no Google Maps e Instagram via Apify.",
-    validation: "busca de perfis e sites com SerpApi.",
+    desc: "Site da agência que cofundei, com captação por formulário e WhatsApp, CRM em Kanban com indicadores e prospecção no Google Maps e Instagram via Apify. Busca de perfis e sites com SerpApi.",
     planned: "buscas agendadas e follow-up automático.",
     src: "https://zettasolucoes.online/",
     label: "Visitar site",
@@ -55,7 +54,7 @@ export default function Projects() {
         </p>
 
         <div>
-          {projects.map(({ img, alt, title, desc, validation, planned, src, label }) => (
+          {projects.map(({ img, alt, title, desc, planned, src, label }) => (
             <div
               key={title}
               className="grid grid-cols-2 gap-[5rem] mb-[11rem] last:mb-0 max-[620px]:grid-cols-1 max-[620px]:gap-[1rem]"
@@ -75,11 +74,9 @@ export default function Projects() {
                 </h3>
                 <div className="text-[1.8rem] text-[#eee] max-w-[60rem] leading-[1.7] mb-12">
                   <p className={label ? "text-left" : "text-justify"}>{desc}</p>
-                  {(validation || planned) && (
+                  {planned && (
                     <p className="mt-4 text-left">
-                      {validation && <><strong>Em validação:</strong> {validation}</>}
-                      {validation && planned && " "}
-                      {planned && <><strong>Planejado:</strong> {planned}</>}
+                      <strong>Planejado:</strong> {planned}
                     </p>
                   )}
                 </div>
