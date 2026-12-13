@@ -14,6 +14,13 @@ const projects = [
     label: "Visitar site",
   },
   {
+    img: "/images/easylog.png",
+    alt: "Easylog",
+    title: "Easylog",
+    desc: "Uma aplicação desktop desenvolvida em Python para automatizar tarefas em um sistema privado, utilizando Tkinter, PyAutoGUI, Pandas, OpenCV, e outras bibliotecas para agilizar processos e reduzir o esforço manual da equipe.",
+    src: "https://github.com/lucasalc25/easylog",
+  },
+  {
     img: "/images/pokedex.png",
     alt: "Pokedex API",
     title: "Pokedex API",
@@ -33,13 +40,6 @@ const projects = [
     title: "DeskOps | Central de suporte",
     desc: "Demonstração de triagem de chamados de TI com filtros, prioridades, prazos de atendimento e histórico. Feita com Next.js, React e TypeScript, consulta dados fictícios em uma API com SQLite e salva alterações da demo no navegador.",
     src: "/support-desk",
-  },
-  {
-    img: "/images/easylog.png",
-    alt: "Easylog",
-    title: "Easylog",
-    desc: "Uma aplicação desktop desenvolvida em Python para automatizar tarefas em um sistema privado, utilizando Tkinter, PyAutoGUI, Pandas, OpenCV, e outras bibliotecas para agilizar processos e reduzir o esforço manual da equipe.",
-    src: "https://github.com/lucasalc25/easylog",
   },
 ];
 
